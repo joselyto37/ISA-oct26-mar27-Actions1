@@ -13,7 +13,7 @@ jobs:
        run: echo "Hola mundo, te saludo Jose"
 
      - name: Mostrar detalles
-       run: 
+       run: |
           hostname
           whoami
           uname -a
